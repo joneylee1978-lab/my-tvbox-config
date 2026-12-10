@@ -1,14 +1,16 @@
 # TVBox 新來源候選清單（僅供人工審核）
 
-產生時間：2026-12-09 12:56 UTC
+產生時間：2026-12-10 15:28 UTC
 
 > 僅擷取核准來源清單中 HTTPS、type=1、CMS 型態的候選；沒有驗證搜尋、播放、授權或安全性。
 > 不自動更改正式配置、候選池或播放實測紀錄；發現結果不等於推薦。
 
-既有來源已排除；來源中符合初步格式條件的項目：7；新候選：5。
+既有來源已排除；來源中符合初步格式條件的項目：9；新候選：7。
 
 | 名稱 | API | 來源清單 |
 |---|---|---|
+| 🍀┃天堂┃资源·1号VIP源 | `https://api.dyttcj.com/api.php/provide/vod` | TVboxorg curated aggregation |
+| 🍀┃巨量┃资源·1号VIP源 | `https://api.juliang.live/api/provide/vod` | TVboxorg curated aggregation |
 | 🥑┃量子┃资源·ok线路1 | `https://lzizy1.com/api.php/provide/vod` | TVboxorg curated aggregation |
 | 🐯┃奇虎┃采集·ok线路1 | `https://caiji.qhzyapi.com/api.php/provide/vod` | TVboxorg curated aggregation |
 | 🐯虎牙采集·ok线路1 | `https://www.huyaapi.com/api.php/provide/vod/from/hym3u8` | TVboxorg curated aggregation |
